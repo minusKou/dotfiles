@@ -16,6 +16,7 @@
       obs-pipewire-audio-capture
       obs-vkcapture
       obs-teleport
+      obs-multi-rtmp
       distroav
     ];
   };
