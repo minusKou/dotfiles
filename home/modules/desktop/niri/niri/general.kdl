@@ -43,24 +43,10 @@ layout {
         inactive-color "#505050"
         urgent-color "#9b0000"
     }
-
-    shadow {
-        softness 30
-        spread 5
-        offset x=0 y=5
-        color "#0007"
-    }
 }
 
 gestures {
     hot-corners {
         off
     }
-}
-
-blur {
-    passes 2
-    offset 3.0
-    noise 0.03
-    saturation 1.0
 }

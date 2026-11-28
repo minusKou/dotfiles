@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-  services.cloudflare-warp.enable = false;
+  services.cloudflare-warp.enable = true;
   environment.systemPackages = with pkgs; [
     cloudflare-warp
   ];

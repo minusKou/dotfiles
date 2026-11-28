@@ -5,6 +5,7 @@
     ./graphics.nix
     ./opentabletdriver.nix
     ./storage.nix
+    # ./tlp.nix
     ./virtual-audio.nix
   ];
 

@@ -1,9 +1,14 @@
 { pkgs, ... }:
+
 {
+  # Uncomment the line below ONLY if home-manager.useGlobalPkgs is NOT set to true:
+  # nixpkgs.config.allowUnfree = true;
+
   home.packages = with pkgs; [
     ffmpeg
     shotcut
     vlc
+    obs-studio-plugins.obs-vkcapture
   ];
 
   programs.obs-studio = {
@@ -17,6 +22,9 @@
       obs-vkcapture
       obs-teleport
       obs-multi-rtmp
+      obs-move-transition
+      obs-scene-as-transition
+      obs-transition-table
       distroav
     ];
   };

@@ -36,4 +36,6 @@
     pkiBundle = "/var/lib/sbctl";
     configurationLimit = 15;
   };
+
+  boot.supportedFilesystems = [ "ntfs" ];
 }

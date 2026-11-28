@@ -58,4 +58,3 @@ window-rule {
     match app-id="steam" title="^Steam Guard$"
     open-floating true
 }
-
